@@ -1,0 +1,8 @@
+{
+  "name": "quinta-nobre-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portal Quinta Nobre com registro de vendas no Discord",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
